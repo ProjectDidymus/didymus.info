@@ -88,6 +88,8 @@ github.com/gethinode/hinode/v3 v3.54.14 h1:iDZ5PJC/es2L0poW2mgEId9G+m9azaR8xybNo
 github.com/gethinode/hinode/v3 v3.54.14/go.mod h1:HLkUFjOpFYFprLamms+bW/lPlruSUf57uVtG+zvQTws=
 github.com/gethinode/hinode/v3 v3.54.16 h1:8/HBou7fxWQaZfPJDV8tGvRa17y+S8YHv2bD82uKO1E=
 github.com/gethinode/hinode/v3 v3.54.16/go.mod h1:G/2qwM7cpfLR9R9QeqtgSkm7K40eomMQByUBScgN7ag=
+github.com/gethinode/hinode/v3 v3.54.21 h1:Xh5WSoFSzi3BmaMuZC66ewuVXYdy5x4TMPxm69GeXmQ=
+github.com/gethinode/hinode/v3 v3.54.21/go.mod h1:G/2qwM7cpfLR9R9QeqtgSkm7K40eomMQByUBScgN7ag=
 github.com/gethinode/mod-blocks/v2 v2.1.4 h1:HV6S8xDQRZ3RaRdpXOPzyULIp53XQZJHWURLGTMBy1Y=
 github.com/gethinode/mod-blocks/v2 v2.1.4/go.mod h1:z+0Rg+I0naJf7VOy9dDuo8FX1dB5bPuMmbWT1QmBFhg=
 github.com/gethinode/mod-blocks/v2 v2.2.5 h1:8glKSX7OENSgbRAp+Bc1JL68Ix3DSWcHWh5dlsNrNsk=
