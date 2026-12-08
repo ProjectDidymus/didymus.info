@@ -98,6 +98,8 @@ github.com/gethinode/hinode/v3 v3.54.27 h1:0/NJRXFnWTCBOw3dcAHSYeBHVYl4MY6GmMjx1
 github.com/gethinode/hinode/v3 v3.54.27/go.mod h1:5uggoFsceSlialmBpcZwXVj5UKVQX57eivS9jkjGx5U=
 github.com/gethinode/hinode/v3 v3.55.4 h1:YIMrMFn1rnw+AOF2hoDWZPIU6MWft+r1nTBTdMsCrhA=
 github.com/gethinode/hinode/v3 v3.55.4/go.mod h1:QJH87njBXH/RFXCbw+eRpROPiz4zg3VdGKR0xu7fCX0=
+github.com/gethinode/hinode/v3 v3.55.6 h1:HOogdFj7PIm4/GFmv0fCZ+OydLe8V8sK+A+/wXZDSSg=
+github.com/gethinode/hinode/v3 v3.55.6/go.mod h1:GRgqhkkDIRuCCQBMoCGJLwEwuTit1s1IUDDrhurpv+0=
 github.com/gethinode/mod-blocks/v2 v2.1.4 h1:HV6S8xDQRZ3RaRdpXOPzyULIp53XQZJHWURLGTMBy1Y=
 github.com/gethinode/mod-blocks/v2 v2.1.4/go.mod h1:z+0Rg+I0naJf7VOy9dDuo8FX1dB5bPuMmbWT1QmBFhg=
 github.com/gethinode/mod-blocks/v2 v2.2.5 h1:8glKSX7OENSgbRAp+Bc1JL68Ix3DSWcHWh5dlsNrNsk=
@@ -150,6 +152,8 @@ github.com/gethinode/mod-blocks/v2 v2.17.7 h1:A90b1rwu70OATqIHw0J0R5jji07ixSE4Yh
 github.com/gethinode/mod-blocks/v2 v2.17.7/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
 github.com/gethinode/mod-blocks/v2 v2.17.8 h1:EsGvKdY39qIyQIYadZIdxrL1tcjySZx4CteqTxpPKIw=
 github.com/gethinode/mod-blocks/v2 v2.17.8/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
+github.com/gethinode/mod-blocks/v2 v2.17.10 h1:7GRd1MX2YFBthBcOkW6GubkIxyPOJ+3wISQoXYWOP7w=
+github.com/gethinode/mod-blocks/v2 v2.17.10/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
 github.com/gethinode/mod-bootstrap v1.3.7 h1:rbjOg//q7dbsM+TkDQLsyk9LKv93D1RUjtcSkvV55UU=
 github.com/gethinode/mod-bootstrap v1.3.7/go.mod h1:CxrYCFzKtBMz3YWG5i/d5jHKCgvUo60NFcCmz2mxCjQ=
 github.com/gethinode/mod-bootstrap v1.5.0 h1:vpcbnNA315kClDeWviL/4yWKt1k1oaxI7Z8HxcoHnpQ=
@@ -174,6 +178,8 @@ github.com/gethinode/mod-csp v1.0.18 h1:Zv3lbJuj3nq2fT2OMiv1o6N5IbgtAhjBX4HhnTjE
 github.com/gethinode/mod-csp v1.0.18/go.mod h1:Nb22QMicoUHgZQUKP5TCgVrSI8K3KU7jLuLBShmotjg=
 github.com/gethinode/mod-csp v1.0.20 h1:y7BzHi67N9aehkr+Kz+Oax0Vke74+zYecKoMxHhnI24=
 github.com/gethinode/mod-csp v1.0.20/go.mod h1:Nb22QMicoUHgZQUKP5TCgVrSI8K3KU7jLuLBShmotjg=
+github.com/gethinode/mod-csp v1.0.21 h1:QxxmMulw3lpnguQ9JivlKLHUP+AOhQq+vLCnwhF9424=
+github.com/gethinode/mod-csp v1.0.21/go.mod h1:Nb22QMicoUHgZQUKP5TCgVrSI8K3KU7jLuLBShmotjg=
 github.com/gethinode/mod-flexsearch/v5 v5.0.2 h1:VAHzYLJECrVBvzn5xvM+FoHSP2VwDDPlUrfJDL8G/gg=
 github.com/gethinode/mod-flexsearch/v5 v5.0.2/go.mod h1:0kRR1xaAhSYVyVICV5+x5bF8OSpfre1DwLdrK3a5uAA=
 github.com/gethinode/mod-flexsearch/v5 v5.1.0 h1:sNi3UJkRupYRzPIdG7oAkHZ+bm/rMuBfjNBHECBsyWg=
