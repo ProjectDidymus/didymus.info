@@ -104,6 +104,8 @@ github.com/gethinode/hinode/v3 v3.55.8 h1:jc5KbwVYb7SruzNw5xvr8dGI1vgIKs4g6irPYH
 github.com/gethinode/hinode/v3 v3.55.8/go.mod h1:GRgqhkkDIRuCCQBMoCGJLwEwuTit1s1IUDDrhurpv+0=
 github.com/gethinode/hinode/v3 v3.57.0 h1:R6vLocwAH4p3HQtRBqYzuifEqUjbtG55GtQ1MZIxLOs=
 github.com/gethinode/hinode/v3 v3.57.0/go.mod h1:GRgqhkkDIRuCCQBMoCGJLwEwuTit1s1IUDDrhurpv+0=
+github.com/gethinode/hinode/v3 v3.57.1 h1:uQf8a6Urri670CsrO4k6+IpKIiZy1NXyFLEz1o87vss=
+github.com/gethinode/hinode/v3 v3.57.1/go.mod h1:xB1TyCByJpyC6J3v2DWskHu6maEAXQ6rRuBkOvaE3WM=
 github.com/gethinode/mod-blocks/v2 v2.1.4 h1:HV6S8xDQRZ3RaRdpXOPzyULIp53XQZJHWURLGTMBy1Y=
 github.com/gethinode/mod-blocks/v2 v2.1.4/go.mod h1:z+0Rg+I0naJf7VOy9dDuo8FX1dB5bPuMmbWT1QmBFhg=
 github.com/gethinode/mod-blocks/v2 v2.2.5 h1:8glKSX7OENSgbRAp+Bc1JL68Ix3DSWcHWh5dlsNrNsk=
@@ -158,6 +160,8 @@ github.com/gethinode/mod-blocks/v2 v2.17.8 h1:EsGvKdY39qIyQIYadZIdxrL1tcjySZx4Ct
 github.com/gethinode/mod-blocks/v2 v2.17.8/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
 github.com/gethinode/mod-blocks/v2 v2.17.10 h1:7GRd1MX2YFBthBcOkW6GubkIxyPOJ+3wISQoXYWOP7w=
 github.com/gethinode/mod-blocks/v2 v2.17.10/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
+github.com/gethinode/mod-blocks/v2 v2.17.11 h1:SZB9kuDJlnLB2WnioMcGSgja3hgWKbzLapzHpQeu3hk=
+github.com/gethinode/mod-blocks/v2 v2.17.11/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
 github.com/gethinode/mod-bootstrap v1.3.7 h1:rbjOg//q7dbsM+TkDQLsyk9LKv93D1RUjtcSkvV55UU=
 github.com/gethinode/mod-bootstrap v1.3.7/go.mod h1:CxrYCFzKtBMz3YWG5i/d5jHKCgvUo60NFcCmz2mxCjQ=
 github.com/gethinode/mod-bootstrap v1.5.0 h1:vpcbnNA315kClDeWviL/4yWKt1k1oaxI7Z8HxcoHnpQ=
@@ -200,6 +204,8 @@ github.com/gethinode/mod-flexsearch/v5 v5.4.2 h1:tiVWF+WiZSmm4WA2s08u9Yf41khMZPo
 github.com/gethinode/mod-flexsearch/v5 v5.4.2/go.mod h1:J/zdm5UKEXS1XKcM8knw3Pb/7LkFqY4UqmQxfTA6uf0=
 github.com/gethinode/mod-flexsearch/v5 v5.4.3 h1:DKrRkeJgYaf3gT63UoHJB9Gog8Qv0FdTddsbphrWasU=
 github.com/gethinode/mod-flexsearch/v5 v5.4.3/go.mod h1:zkPSkBmVm1yXAOCBFRb605jwLwUtI5M67pp656Ge81U=
+github.com/gethinode/mod-flexsearch/v5 v5.5.0 h1:+2mAj30y598aT8eFJrc7r2H1PMBKJmw0+ncYL/2axtY=
+github.com/gethinode/mod-flexsearch/v5 v5.5.0/go.mod h1:jRNoaa3o+5GXQJdior39om4nTsIwCzM5KMDnQnbrTcw=
 github.com/gethinode/mod-fontawesome/v6 v6.0.1 h1:Wq51kwbtlZYjLQdSbLjn1Qjf4ZkmGIbYrwxlO2vt9Q8=
 github.com/gethinode/mod-fontawesome/v6 v6.0.1/go.mod h1:Pz24mpGcg4FvGHhwPiuEZzOzISeOcoaQROhI6xLW2bU=
 github.com/gethinode/mod-fontawesome/v6 v6.1.1 h1:k5Jy7nA+YfLZ9YqXH8hyaiw9wjAeOxNEUcnu6fynnJo=
